@@ -1,15 +1,12 @@
 # 🔐 Caesar Cipher Advanced Tool
 
-A simple yet powerful **Caesar Cipher encryption & decryption tool** for both **text** and **files**.  
-It features a **colorful command-line interface**, ASCII-art banner, and logging for operations.  
+A simple yet powerful **Caesar Cipher encryption & decryption tool** for both **text** and **files**. 
 
 ---
 
 ## ✨ Features
 - Encrypt or decrypt **text** directly.
 - Encrypt or decrypt entire **files** (saves output automatically).
-- Fancy **ASCII banner** with author tag (`Made by l1quid`).
-- **Color-coded UI** for better readability.
 - Logs all operations to `caesar_tool.log`.
 
 ---
